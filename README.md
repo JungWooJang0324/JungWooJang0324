@@ -2,24 +2,6 @@
 
 # Juliana Jang
 
-<h2 align="center">About me</h2>
-
-```java
-public Class Main{
-public static void main(){
-	System.out.println(
-      "- ⚡ Quick bio: Hi I'm Juliana Jang from Republic of Korea. I'm a  Full stack Web developer" +
-      "- 🌱 I’m currently capable of : Java, Linux, Docker,K8s , Oracle SQL, MySql"+
-      "- 👯 I’m hopeing to learn : React, AWS, Big Data"+
-      "- 🤔 I’m looking for help with : Literally Everything 😅"+
-      "- 💬 Ask me about : Java, Linux, Docker,K8s , Oracle SQL, MySql "+
-      "- 📫 How to reach me: https://github.com/JungWooJang0324"
-    );
-}
-
-
-}
-```
 
 <h2 align="center">You can reach me at </h2>
 
